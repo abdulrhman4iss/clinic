@@ -1,16 +1,32 @@
-# clinic
+<div align="center">
 
-A new Flutter project.
+# 🏥 Clinic
 
-## Getting Started
+### A clinic application built with Flutter
 
-This project is a starting point for a Flutter application.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-A few resources to get you started if this is your first Flutter project:
+</div>
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📱 About
+
+**Clinic** is a mobile application built with **Flutter** and **Dart** as part of my specialization in Flutter development, alongside Laravel and React.
+
+## 🛠️ Built With
+
+- Flutter
+- Dart
+
+## 🚀 Getting Started
+
+```bash
+flutter pub get
+flutter run
+```
+
+## 👨‍💻 Developer
+
+Built by [aboodissa](https://github.com/abdulrhman4iss) — Laravel · Flutter · React developer.
