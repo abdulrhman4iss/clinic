@@ -21,10 +21,11 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: stable
+          flutter-version: '3.29.3'
       - name: Get dependencies
         run: flutter pub get
       - name: Build APK
-        run: flutter build apk --release --split-per-abi -t lib/index.dart --android-skip-build-dependency-validation
+        run: flutter build apk --release --split-per-abi -t lib/index.dart
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
