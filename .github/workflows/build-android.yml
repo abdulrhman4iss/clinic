@@ -24,7 +24,7 @@ jobs:
       - name: Get dependencies
         run: flutter pub get
       - name: Build APK
-        run: flutter build apk --release --split-per-abi -t lib/index.dart
+        run: flutter build apk --release --split-per-abi -t lib/index.dart --android-skip-build-dependency-validation
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
