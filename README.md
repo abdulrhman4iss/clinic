@@ -27,6 +27,12 @@ flutter pub get
 flutter run
 ```
 
+## 📥 Download
+
+Latest release: **v1.0.0**
+
+https://github.com/abdulrhman4iss/clinic/releases
+
 ## 👨‍💻 Developer
 
 Built by [aboodissa](https://github.com/abdulrhman4iss) — Laravel · Flutter · React developer.
